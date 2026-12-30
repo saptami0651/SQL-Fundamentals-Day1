@@ -1,0 +1,11 @@
+sale_id,customer_name,product,city,amount,quantity
+1,Rahul,Laptop,Bengaluru,55000.0,1
+2,Priya,Mobile,Mysuru,20000.0,2
+3,Kiran,Headphones,Bengaluru,2000.0,1
+4,Sneha,Laptop,Chennai,60000.0,1
+5,Arjun,Mobile,Hyderabad,15000.0,3
+6,Divya,Keyboard,Mysuru,1500.0,2
+7,Anil,Mouse,Bengaluru,800.0,1
+8,Meena,Monitor,Chennai,12000.0,1
+9,Ravi,Laptop,Hyderabad,50000.0,1
+10,Pooja,Mobile,Bengaluru,25000.0,2
